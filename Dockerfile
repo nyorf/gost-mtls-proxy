@@ -35,8 +35,8 @@ RUN set -eux; \
 # assembly jar + a jlink runtime holding only the modules the jar actually reaches for
 FROM ubuntu:26.04 AS app
 
-ARG SBT_VERSION=2.0.11
-ARG SBT_SHA256=d8409a244e97c3839f27c4f435f49421196c126a450d30f4cf53522d39e3c379
+ARG SBT_VERSION=2.1.3
+ARG SBT_SHA256=92ecf411faa20f338d2a51008abf02af699f1f3d179ff834493f256c9b079e55
 
 # binutils is for jlink --strip-debug, which shells out to objcopy for the native libraries
 RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
