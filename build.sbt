@@ -1,4 +1,4 @@
-scalaVersion := "3.10.0"
+scalaVersion := "3.10.1"
 version := "1.2.2"
 
 lazy val http4sVersion = "0.23.38"
