@@ -98,7 +98,7 @@ For a container from the published image:
 For a build from source:
 
 - podman or docker with network access. The build downloads gost-engine and sbt.
-- A JDK 25 and sbt 2.1.3 for the tests on your machine. The image build does not use them.
+- A JDK 25 and sbt 2.1.4 for the tests on your machine. The image build does not use them.
 
 ## Quick start
 
@@ -603,7 +603,7 @@ The build has three stages:
 sbt "scalafmtCheckAll; scalafmtSbtCheck; testFull"
 ```
 
-The build uses Scala 3.10.0 and sbt 2.1.3.
+The build uses Scala 3.10.1 and sbt 2.1.4.
 The tests use no certificate. The tests make no connection to the target API.
 
 ### Container registries

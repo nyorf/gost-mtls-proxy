@@ -110,8 +110,8 @@ jar. License for each was read from the artifact's own published Maven POM
 bundled inside the jar itself.
 
 **Apache License 2.0:**
-`org.scala-lang:scala3-library_3:3.10.0`,
-`org.scala-lang:scala-library:3.10.0` (the Scala standard library — Scala 3.10
+`org.scala-lang:scala3-library_3:3.10.1`,
+`org.scala-lang:scala-library:3.10.1` (the Scala standard library — Scala 3.10
 depends on a shared `scala-library` artifact alongside `scala3-library`),
 `org.http4s:http4s-core_3:0.23.38`, `http4s-server_3`, `http4s-client_3`,
 `http4s-ember-core_3`, `http4s-ember-server_3`, `http4s-ember-client_3`,

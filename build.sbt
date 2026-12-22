@@ -1,5 +1,5 @@
 scalaVersion := "3.10.1"
-version := "1.2.2"
+version := "1.2.3"
 
 lazy val http4sVersion = "0.23.38"
 lazy val circeVersion = "0.14.17"
