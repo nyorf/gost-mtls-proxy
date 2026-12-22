@@ -35,8 +35,8 @@ RUN set -eux; \
 # assembly jar + a jlink runtime holding only the modules the jar actually reaches for
 FROM ubuntu:26.04 AS app
 
-ARG SBT_VERSION=2.1.3
-ARG SBT_SHA256=92ecf411faa20f338d2a51008abf02af699f1f3d179ff834493f256c9b079e55
+ARG SBT_VERSION=2.1.4
+ARG SBT_SHA256=1b767fcb1627d05eb1ede04f2287b182ba053d17f1b4f768e14c8cc0e2d85405
 
 # binutils is for jlink --strip-debug, which shells out to objcopy for the native libraries
 RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
@@ -78,11 +78,13 @@ ARG CI_REF=""
 ENV CI_COMMIT=${CI_COMMIT} CI_REF=${CI_REF}
 
 # the final image cannot install packages: both apt source mechanisms are emptied on purpose
+# ubuntu includes Pebble, but this image uses its own entrypoint to start stunnel and Java
 RUN set -eux; \
     apt-get update; \
     DEBIAN_FRONTEND=noninteractive apt-get -y upgrade; \
     DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
         stunnel4 openssl ca-certificates curl; \
+    rm -f /bin/pebble; \
     find /usr/share/doc -mindepth 1 ! -name copyright ! -type d -delete; \
     find /usr/share/doc -mindepth 1 -type d -empty -delete; \
     rm -rf /usr/share/man/* /usr/share/locale/* /var/cache/apt/* /var/lib/apt/lists/*; \

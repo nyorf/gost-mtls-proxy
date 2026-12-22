@@ -1,5 +1,5 @@
-scalaVersion := "3.10.0"
-version := "1.2.2"
+scalaVersion := "3.10.1"
+version := "1.2.3"
 
 lazy val http4sVersion = "0.23.38"
 lazy val circeVersion = "0.14.17"
@@ -13,7 +13,7 @@ lazy val root = (project in file("."))
       "io.circe" %% "circe-core" % circeVersion,
       "io.circe" %% "circe-parser" % circeVersion,
       "org.slf4j" % "slf4j-api" % "2.0.20",
-      "org.scalameta" %% "munit" % "1.3.6" % Test,
+      "org.scalameta" %% "munit" % "1.3.7" % Test,
       "org.typelevel" %% "munit-cats-effect" % "2.2.1" % Test
     ),
     scalacOptions ++= Seq("-deprecation", "-feature", "-unchecked"),
