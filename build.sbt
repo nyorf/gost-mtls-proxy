@@ -13,7 +13,7 @@ lazy val root = (project in file("."))
       "io.circe" %% "circe-core" % circeVersion,
       "io.circe" %% "circe-parser" % circeVersion,
       "org.slf4j" % "slf4j-api" % "2.0.20",
-      "org.scalameta" %% "munit" % "1.3.6" % Test,
+      "org.scalameta" %% "munit" % "1.3.7" % Test,
       "org.typelevel" %% "munit-cats-effect" % "2.2.1" % Test
     ),
     scalacOptions ++= Seq("-deprecation", "-feature", "-unchecked"),
